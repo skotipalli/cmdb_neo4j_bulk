@@ -1,0 +1,51 @@
+instance_id,name,make,model,height_u,environment,role,os
+CS-0001,Server-001,HPE,SYS-6049P,2,PROD,ML,Ubuntu 24.04
+CS-0002,Server-002,Lenovo,SYS-6049P,2,QA,Web,Ubuntu 24.04
+CS-0003,Server-003,Cisco,R640,1,PROD,App,Ubuntu 24.04
+CS-0004,Server-004,Dell,DL380,1,QA,ML,Ubuntu 22.04
+CS-0005,Server-005,Dell,R740xd,4,PROD,Web,RHEL 9
+CS-0006,Server-006,Cisco,SR650,2,DEV,Database,RHEL 9
+CS-0007,Server-007,Dell,SYS-6049P,4,TEST,Web,Ubuntu 24.04
+CS-0008,Server-008,Supermicro,R740xd,2,PROD,ML,Windows Server 2022
+CS-0009,Server-009,HPE,DL380,1,DEV,ML,Windows Server 2022
+CS-0010,Server-010,Cisco,SR650,2,DEV,Backup,Windows Server 2022
+CS-0011,Server-011,Cisco,R640,2,TEST,Database,RHEL 9
+CS-0012,Server-012,Cisco,SR650,2,PROD,Backup,Ubuntu 24.04
+CS-0013,Server-013,HPE,R640,2,TEST,Backup,RHEL 9
+CS-0014,Server-014,Cisco,SYS-6049P,2,TEST,Web,Ubuntu 22.04
+CS-0015,Server-015,Lenovo,R740xd,4,TEST,Web,Ubuntu 24.04
+CS-0016,Server-016,Cisco,DL380,1,TEST,Web,Ubuntu 22.04
+CS-0017,Server-017,Supermicro,SR650,1,TEST,Backup,Ubuntu 22.04
+CS-0018,Server-018,Dell,R740xd,1,QA,Database,Ubuntu 22.04
+CS-0019,Server-019,HPE,R740xd,1,PROD,ML,Ubuntu 22.04
+CS-0020,Server-020,Cisco,R640,1,DEV,Database,Windows Server 2022
+CS-0021,Server-021,Supermicro,SYS-6049P,1,DEV,ML,Ubuntu 22.04
+CS-0022,Server-022,Supermicro,DL380,4,DEV,App,RHEL 9
+CS-0023,Server-023,Cisco,DL380,4,QA,ML,Ubuntu 22.04
+CS-0024,Server-024,Lenovo,R640,1,DEV,Web,RHEL 9
+CS-0025,Server-025,HPE,DL380,1,PROD,Database,Ubuntu 22.04
+CS-0026,Server-026,Supermicro,R740xd,2,DEV,Web,Ubuntu 22.04
+CS-0027,Server-027,Supermicro,SR650,4,PROD,Database,Windows Server 2022
+CS-0028,Server-028,Dell,DL380,4,PROD,App,Windows Server 2022
+CS-0029,Server-029,Dell,DL380,1,TEST,Database,Ubuntu 22.04
+CS-0030,Server-030,Lenovo,SYS-6049P,2,PROD,Backup,Ubuntu 22.04
+CS-0031,Server-031,HPE,R740xd,2,PROD,Web,RHEL 9
+CS-0032,Server-032,Lenovo,SYS-6049P,4,DEV,ML,Windows Server 2022
+CS-0033,Server-033,Supermicro,DL380,4,TEST,Backup,Windows Server 2022
+CS-0034,Server-034,Lenovo,SYS-6049P,2,DEV,Web,Windows Server 2022
+CS-0035,Server-035,Lenovo,DL380,1,DEV,ML,Ubuntu 24.04
+CS-0036,Server-036,Lenovo,DL380,1,QA,Backup,RHEL 9
+CS-0037,Server-037,Lenovo,DL380,1,TEST,Web,Ubuntu 24.04
+CS-0038,Server-038,Dell,SYS-6049P,1,PROD,App,Windows Server 2022
+CS-0039,Server-039,Cisco,SYS-6049P,2,DEV,Web,Ubuntu 22.04
+CS-0040,Server-040,Dell,DL380,4,TEST,Database,RHEL 9
+CS-0041,Server-041,Lenovo,SYS-6049P,1,DEV,Database,RHEL 9
+CS-0042,Server-042,Dell,DL380,4,PROD,App,Windows Server 2022
+CS-0043,Server-043,Dell,SYS-6049P,4,QA,Backup,Windows Server 2022
+CS-0044,Server-044,Supermicro,R640,2,TEST,Backup,RHEL 9
+CS-0045,Server-045,Lenovo,R740xd,4,TEST,Database,RHEL 9
+CS-0046,Server-046,Lenovo,R740xd,1,QA,Web,Ubuntu 22.04
+CS-0047,Server-047,Cisco,SR650,1,QA,Backup,RHEL 9
+CS-0048,Server-048,Cisco,R640,1,TEST,ML,Windows Server 2022
+CS-0049,Server-049,Dell,SYS-6049P,4,DEV,Backup,Ubuntu 22.04
+CS-0050,Server-050,HPE,SYS-6049P,2,DEV,Database,Ubuntu 22.04

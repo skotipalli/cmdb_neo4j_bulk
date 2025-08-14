@@ -1,0 +1,51 @@
+instance_id,name,vendor,model,st_type
+ST-0001,Storage-001,HPE,Nimble,SAN
+ST-0002,Storage-002,HPE,Nimble,NAS
+ST-0003,Storage-003,HPE,AFF-A250,SAN
+ST-0004,Storage-004,DellEMC,Nimble,NAS
+ST-0005,Storage-005,NetApp,AFF-A250,SAN
+ST-0006,Storage-006,HPE,AFF-A250,SAN
+ST-0007,Storage-007,Pure,FlashArray//X,NAS
+ST-0008,Storage-008,HPE,AFF-A250,SAN
+ST-0009,Storage-009,Pure,Nimble,NAS
+ST-0010,Storage-010,HPE,Unity XT,NAS
+ST-0011,Storage-011,HPE,AFF-A250,NAS
+ST-0012,Storage-012,DellEMC,Nimble,SAN
+ST-0013,Storage-013,NetApp,Unity XT,NAS
+ST-0014,Storage-014,NetApp,FlashArray//X,NAS
+ST-0015,Storage-015,Pure,Nimble,NAS
+ST-0016,Storage-016,NetApp,FlashArray//X,NAS
+ST-0017,Storage-017,DellEMC,Nimble,NAS
+ST-0018,Storage-018,HPE,Unity XT,NAS
+ST-0019,Storage-019,DellEMC,AFF-A250,SAN
+ST-0020,Storage-020,NetApp,Unity XT,NAS
+ST-0021,Storage-021,NetApp,FlashArray//X,NAS
+ST-0022,Storage-022,HPE,Unity XT,SAN
+ST-0023,Storage-023,Pure,Nimble,SAN
+ST-0024,Storage-024,DellEMC,FlashArray//X,NAS
+ST-0025,Storage-025,NetApp,Unity XT,NAS
+ST-0026,Storage-026,Pure,Unity XT,SAN
+ST-0027,Storage-027,HPE,Nimble,NAS
+ST-0028,Storage-028,NetApp,AFF-A250,NAS
+ST-0029,Storage-029,NetApp,FlashArray//X,SAN
+ST-0030,Storage-030,DellEMC,Unity XT,NAS
+ST-0031,Storage-031,Pure,AFF-A250,NAS
+ST-0032,Storage-032,HPE,AFF-A250,SAN
+ST-0033,Storage-033,Pure,AFF-A250,NAS
+ST-0034,Storage-034,Pure,Nimble,NAS
+ST-0035,Storage-035,HPE,Nimble,SAN
+ST-0036,Storage-036,Pure,FlashArray//X,NAS
+ST-0037,Storage-037,DellEMC,Unity XT,NAS
+ST-0038,Storage-038,HPE,Unity XT,NAS
+ST-0039,Storage-039,Pure,FlashArray//X,SAN
+ST-0040,Storage-040,HPE,FlashArray//X,NAS
+ST-0041,Storage-041,HPE,Nimble,SAN
+ST-0042,Storage-042,HPE,Unity XT,SAN
+ST-0043,Storage-043,DellEMC,AFF-A250,NAS
+ST-0044,Storage-044,DellEMC,AFF-A250,SAN
+ST-0045,Storage-045,Pure,FlashArray//X,NAS
+ST-0046,Storage-046,NetApp,AFF-A250,SAN
+ST-0047,Storage-047,DellEMC,Unity XT,SAN
+ST-0048,Storage-048,DellEMC,FlashArray//X,NAS
+ST-0049,Storage-049,HPE,AFF-A250,SAN
+ST-0050,Storage-050,Pure,Unity XT,SAN
